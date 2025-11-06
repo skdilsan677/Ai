@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Language Partner",
+  "description": "An AI-powered conversational partner to help you practice and improve your fluency in a new language. Utilizes Gemini's real-time audio capabilities for a natural conversational experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
